@@ -1,0 +1,1385 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Afghanistan National Portal - Government Services&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Reset &amp; Base */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Modern Header */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modern-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #1e40af, #3b82f6);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-text h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-text p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #64748b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-link {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-link:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.login-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #3b82f6, #1d4ed8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.login-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Hero Section */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 4rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero::before {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: url('data:image/svg+xml,&lt;svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"&gt;&lt;rect width="100" height="100" fill="none"/&gt;&lt;path d="M0,50 Q25,0 50,50 T100,50" stroke="white" stroke-width="1" fill="none" opacity="0.1"/&gt;&lt;/svg&gt;');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #60a5fa, #93c5fd);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-background-clip: text;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-text-fill-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hero p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #dbeafe;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-box {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-input {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #3b82f6, #1d4ed8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #2563eb, #1e40af);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Quick Access */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-access {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: -2rem auto 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-4px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Main Container */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Services Grid */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.services-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-4px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #3b82f6, #1d4ed8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-description {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #64748b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.service-agency {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f5f9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.25rem 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.direct-link {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.direct-link:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: underline;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Category Tabs */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.category-tabs {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.category-tab {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.category-tab:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.category-tab.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #3b82f6, #1d4ed8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Login Modal */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0, 0, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(4px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.2s ease-out;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 400px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #1e3a8a, #1e40af);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-header h3 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-group {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-input {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.form-input:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.875rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #3b82f6, #1d4ed8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #2563eb, #1e40af);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-footer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-top: 1px solid #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Stats */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 2rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-value {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e293b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #64748b;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Footer */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #1e293b, #0f172a);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 3rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-section h4 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #cbd5e1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links li {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links a {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #94a3b8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.footer-links a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.copyright {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-top: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-top: 1px solid #334155;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #94a3b8;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Responsive */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 1024px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.quick-grid,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: repeat(2, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.services-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.footer-content {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: repeat(2, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.hero h2 {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.header-container {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.category-tabs {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>overflow-x: auto;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>flex-wrap: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 480px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.quick-grid,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.services-grid {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.footer-content {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Utility Classes */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tag {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f5f9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.25rem 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tag.popular {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fef3c7;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #92400e;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tag.new {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #dbeafe;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1e40af;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #10b981;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.25rem 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Loading Animation */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 0.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading span {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: bounce 1.4s infinite ease-in-out both;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading span:nth-child(1) { animation-delay: -0.32s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading span:nth-child(2) { animation-delay: -0.16s; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes bounce {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0%, 80%, 100% { transform: scale(0); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>40% { transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Modern Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="modern-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="header-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="logo"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="logo-icon"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>AFG&lt;br&gt;GOV</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="logo-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h1&gt;Afghanistan Portal&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;National E-Government Services&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#services" class="nav-link"&gt;Services&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="nav-link"&gt;Documents&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="nav-link"&gt;Payments&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="nav-link"&gt;Help&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="#" class="login-btn" onclick="showLogin()"&gt;Login&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Access Government Services Online&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Apply for documents, pay bills, and access all government services from one secure platform.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="search-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" class="search-input" placeholder="Search for services (e.g., Passport, Tazkira, Electricity)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="search-btn"&gt;Search&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Quick Access --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="quick-access"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="quick-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="quick-card" onclick="openService('passport')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-icon"&gt;<span class="s1">📘</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-label"&gt;Passport&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="quick-card" onclick="openService('tazkira')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-icon"&gt;<span class="s1">🆔</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-label"&gt;e-Tazkira&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="quick-card" onclick="openService('driving')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-icon"&gt;<span class="s1">🚗</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-label"&gt;Driving License&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="#" class="quick-card" onclick="openService('electricity')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-icon"&gt;<span class="s1">⚡</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="quick-label"&gt;Electricity Bill&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Main Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="main-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Stats --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="stats-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-value"&gt;45+&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-label"&gt;Services Available&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-value"&gt;98%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-label"&gt;Online Processing&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-value"&gt;2.1M+&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-label"&gt;Users Served&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-value"&gt;24/7&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-label"&gt;Available&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Category Tabs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="category-tabs" id="categoryTabs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Tabs will be added by JavaScript --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Services Grid --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="services"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2 class="section-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span&gt;<span class="s1">⚡</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>All Government Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h2&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="services-grid" id="servicesGrid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Services will be loaded by JavaScript --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="footer-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="footer-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4&gt;Quick Links&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="https://nsia.gov.af" target="_blank"&gt;NSIA&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="https://moi.gov.af" target="_blank"&gt;Ministry of Interior&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="https://mfa.gov.af" target="_blank"&gt;Ministry of Foreign Affairs&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="https://mof.gov.af" target="_blank"&gt;Ministry of Finance&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="footer-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4&gt;Services&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" onclick="openService('passport')"&gt;Passport Services&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" onclick="openService('tazkira')"&gt;e-Tazkira&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" onclick="openService('driving')"&gt;Driving License&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#" onclick="openService('electricity')"&gt;Pay Bills&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="footer-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4&gt;Support&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Help Center&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Contact Us&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;FAQ&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Complaints&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="footer-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h4&gt;Legal&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;ul class="footer-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Privacy Policy&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Terms of Service&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Security&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;li&gt;&lt;a href="#"&gt;Accessibility&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="copyright"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>© 2025 Government of Afghanistan. All rights reserved.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Official National E-Government Portal</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Login Modal --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="modal" id="loginModal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="modal-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3&gt;Government Portal Login&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Secure access to all services&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="modal-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;form id="loginForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="form-label"&gt;Username / Tazkira Number&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" class="form-input" id="username" placeholder="Enter username"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="form-label"&gt;Password&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="password" class="form-input" id="password" placeholder="Enter password"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="button" class="modal-btn" onclick="handleLogin()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Login to Portal</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/form&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="modal-footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;For demo: Use any credentials&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p&gt;&lt;small&gt;In real system, use your government credentials&lt;/small&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Comprehensive Services Data with REAL LINKS</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const services = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Passport &amp; Travel Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'passport',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Passport Application &amp; Renewal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for new passport or renew existing passport online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Directorate of Passports',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📘</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://passport.moi.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['online', 'urgent']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'visa',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Visa Application (e-Visa)',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for Afghanistan entry visa online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Foreign Affairs',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">✈️</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://evisa.mfa.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['online']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'hajj',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Hajj Registration',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register for Hajj pilgrimage',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoHRA',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🕋</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://mohra.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['seasonal']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// National ID Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'tazkira',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'e-Tazkira Application',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for electronic National ID Card',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'NSIA',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🆔</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://nid.nsia.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['mandatory', 'online']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'birth_certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Birth Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register and obtain birth certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'NSIA',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">👶</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://nsia.gov.af/services/birth-certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['family']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'marriage_cert',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Marriage Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register marriage and obtain certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Supreme Court',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">💍</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://supremecourt.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['legal']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Driving &amp; Vehicle Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'driving',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Driving License',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for new driving license or renewal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Traffic Department',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🚗</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://traffic.moi.gov.af/license',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['transport']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'vehicle_reg',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Vehicle Registration',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register new vehicle or transfer ownership',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Traffic Department',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🚙</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://traffic.moi.gov.af/vehicle',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['transport']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'traffic_fines',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Traffic Fines Payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Pay traffic violation fines online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Interior',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🚦</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://moi.gov.af/traffic',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['payment']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Business &amp; Finance</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'business_license',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Business License',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register new business or renew license',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Commerce',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">💼</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://acbr.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['commercial']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'tax_registration',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Tax Registration (TIN)',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register for Tax Identification Number',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Finance',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">💰</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://ard.gov.af/tin',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['mandatory']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'customs',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Customs Declaration',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Submit customs declarations online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Customs Department',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📦</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://customs.mof.gov.af/ases',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['import/export']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'work_permit',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Work Permit',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for work permit for foreigners',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoLSA',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">👷</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://molsa.gov.af/work-permits',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['employment']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Education Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'kankor',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Kankor Exam Results',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Check university entrance exam results',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'NTEA / MoHE',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🎓</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://nexa.gov.af/results',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['students']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'diploma_attest',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Diploma Attestation',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Attest university diplomas and certificates',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoHE',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📜</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://mohe.gov.af/attestation',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['verification']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'school_cert',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'School Certificate Verification',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Verify school certificates online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Education',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📚</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://moe.gov.af/verification',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['verification']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Payment Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'electricity',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Electricity Bill Payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Pay electricity bills online (DABS)',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'DABS',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">⚡</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://brs.dabs.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['utility', 'monthly']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'water_bill',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Water Bill Payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Pay water utility bills online',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'AUWSSC',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">💧</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://auwssc.gov.af/billing',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['utility']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'property_tax',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Property Tax Payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Pay property and municipal taxes',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Kabul Municipality',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🏠</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://km.gov.af/services/safayi',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['property']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Health Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'vaccination',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Vaccination Records',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Access vaccination records and certificates',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoPH',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">💉</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://moph.gov.af/vaccine',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['health']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'health_card',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Health Services Card',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for government health services card',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoPH',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🏥</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://moph.gov.af/services',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['health']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'martyrs_card',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Martyrs' &amp; Disabled Card",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for special assistance cards',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MMD',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🕊️</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://mmd.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['social']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Legal &amp; Security</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'police_clearance',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Police Clearance Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for criminal record clearance',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Interior',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">👮</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://moi.gov.af/clearance',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['security']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'document_attest',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Document Attestation',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Attest documents for international use',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Ministry of Foreign Affairs',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📋</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://mfa.gov.af/consular',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['legal']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'land_title',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Land Title Verification',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Verify land ownership documents',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MUDL (Arazi)',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📍</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://mudl.gov.af/arazi',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['property']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Postal &amp; Telecom</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'postal_tracking',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Postal Service Tracking',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Track postal packages and mail',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Afghan Post',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📮</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://afghanpost.gov.af/tracking',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['tracking']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'telecom_complaint',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Telecom Complaints',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register telecom service complaints',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'ATRA',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">📱</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://atra.gov.af/complaints',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['complaint']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'domain_reg',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: '.af Domain Registration',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Register .af domain names',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'MoCIT',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">🌐</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://nic.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['internet']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Employment Services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'civil_service',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Civil Service Jobs',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Apply for government jobs',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'IARCSC',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'employment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">👔</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://iarcsc.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['jobs']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'pension',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: 'Pension Status',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>description: 'Check retirement pension status',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>agency: 'Pension Directorate',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>category: 'employment',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon: '<span class="s1">👴</span>',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link: 'https://pf.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>tags: ['retirement']</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Categories</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const categories = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'all', name: 'All Services', icon: '<span class="s1">⭐</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'travel', name: 'Travel &amp; Passport', icon: '<span class="s1">✈️</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'citizen', name: 'Citizen Services', icon: '<span class="s1">👤</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'legal', name: 'Legal &amp; Traffic', icon: '<span class="s1">⚖️</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'business', name: 'Business &amp; Finance', icon: '<span class="s1">💼</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'education', name: 'Education', icon: '<span class="s1">🎓</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'payment', name: 'Payments', icon: '<span class="s1">💰</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'health', name: 'Health', icon: '<span class="s1">🏥</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'employment', name: 'Employment', icon: '<span class="s1">👔</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{ id: 'popular', name: 'Popular', icon: '<span class="s1">🔥</span>' }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// App State</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentCategory = 'all';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let searchQuery = '';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function init() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderCategories();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setupEventListeners();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Render Categories</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderCategories() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('categoryTabs');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = categories.map(cat =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="category-tab ${currentCategory === cat.id ? 'active' : ''}"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>onclick="filterServices('${cat.id}')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>${cat.icon} ${cat.name}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`).join('');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Render Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderServices() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('servicesGrid');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let filteredServices = services.filter(service =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Filter by category</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (currentCategory === 'popular') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return service.popular;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else if (currentCategory !== 'all') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return service.category === currentCategory;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Filter by search</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (searchQuery) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const query = searchQuery.toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return service.title.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                           </span>service.description.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                           </span>service.agency.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                           </span>service.tags.some(tag =&gt; tag.toLowerCase().includes(query));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>return true;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = filteredServices.map(service =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="${service.link}" target="_blank" class="service-card" onclick="trackServiceClick('${service.id}')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>${service.popular ? '&lt;span class="badge"&gt;Popular&lt;/span&gt;' : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="service-icon"&gt;${service.icon}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="service-title"&gt;${service.title}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="service-agency"&gt;${service.agency}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="service-description"&gt;${service.description}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${service.tags.map(tag =&gt; `&lt;span class="tag ${tag === 'popular' ? 'popular' : ''}"&gt;${tag}&lt;/span&gt;`).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="${service.link}" target="_blank" class="direct-link"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Go to Service <span class="s2">→</span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`).join('');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Filter Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function filterServices(category) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentCategory = category;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderCategories();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Open Service</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openService(serviceId) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const service = services.find(s =&gt; s.id === serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (service) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Track click</p>
+<p class="p1"><span class="Apple-converted-space">                </span>trackServiceClick(serviceId);</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Open in new tab</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.open(service.link, '_blank');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Track Service Clicks</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function trackServiceClick(serviceId) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const service = services.find(s =&gt; s.id === serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>console.log(`Service clicked: ${service.title}`);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// In real system, this would send to analytics</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const clicks = JSON.parse(localStorage.getItem('service_clicks')) || {};</p>
+<p class="p1"><span class="Apple-converted-space">            </span>clicks[serviceId] = (clicks[serviceId] || 0) + 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('service_clicks', JSON.stringify(clicks));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Login Functions</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showLogin() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loginModal').classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function hideLogin() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loginModal').classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function handleLogin() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const username = document.getElementById('username').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const password = document.getElementById('password').value;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (username &amp;&amp; password) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert(`Login successful!\n\nWelcome to Afghanistan Government Portal.\n\nIn real system, you would be redirected to your dashboard.`);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>hideLogin();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert('Please enter both username and password');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Setup Event Listeners</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setupEventListeners() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Search</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const searchInput = document.querySelector('.search-input');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const searchBtn = document.querySelector('.search-btn');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchInput.addEventListener('input', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchQuery = e.target.value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchQuery = searchInput.value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Close modal on outside click</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('loginModal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (e.target === modal) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>hideLogin();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Close on escape</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.addEventListener('keydown', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (e.key === 'Escape') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>hideLogin();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Quick Service Functions</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function quickPassport() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openService('passport');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function quickTazkira() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openService('tazkira');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function quickDriving() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openService('driving');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function quickElectricity() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>openService('electricity');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize on load</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('DOMContentLoaded', init);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Make functions global</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.filterServices = filterServices;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.openService = openService;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.showLogin = showLogin;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.hideLogin = hideLogin;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.handleLogin = handleLogin;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.quickPassport = quickPassport;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.quickTazkira = quickTazkira;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.quickDriving = quickDriving;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.quickElectricity = quickElectricity;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Demo: Auto-show login modal on page load</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!localStorage.getItem('welcome_shown')) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showLogin();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>localStorage.setItem('welcome_shown', 'true');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>

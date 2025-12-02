@@ -1,0 +1,866 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">// Afghan E-Government Portal - Complete JavaScript</p>
+<p class="p1">(function() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Comprehensive Services Data with REAL LINKS</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const services = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Passport &amp; Travel Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'passport',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Passport Application &amp; Renewal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for new passport or renew existing passport online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Directorate of Passports',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📘</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://passport.moi.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['online', 'urgent']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'visa',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Visa Application (e-Visa)',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for Afghanistan entry visa online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Foreign Affairs',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">✈️</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://evisa.mfa.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['online']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'hajj',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Hajj Registration',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register for Hajj pilgrimage',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoHRA',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'travel',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🕋</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://mohra.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['seasonal']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// National ID Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'tazkira',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'e-Tazkira Application',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for electronic National ID Card',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'NSIA',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🆔</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://nid.nsia.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['mandatory', 'online']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'birth_certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Birth Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register and obtain birth certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'NSIA',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">👶</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://nsia.gov.af/services/birth-certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['family']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'marriage_cert',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Marriage Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register marriage and obtain certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Supreme Court',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'citizen',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">💍</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://supremecourt.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['legal']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Driving &amp; Vehicle Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'driving',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Driving License',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for new driving license or renewal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Traffic Department',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🚗</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://traffic.moi.gov.af/license',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['transport']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'vehicle_reg',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Vehicle Registration',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register new vehicle or transfer ownership',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Traffic Department',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🚙</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://traffic.moi.gov.af/vehicle',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['transport']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'traffic_fines',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Traffic Fines Payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Pay traffic violation fines online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Interior',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🚦</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://moi.gov.af/traffic',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['payment']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Business &amp; Finance</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'business_license',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Business License',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register new business or renew license',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Commerce',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">💼</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://acbr.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['commercial']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'tax_registration',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Tax Registration (TIN)',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register for Tax Identification Number',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Finance',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">💰</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://ard.gov.af/tin',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['mandatory']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'customs',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Customs Declaration',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Submit customs declarations online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Customs Department',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📦</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://customs.mof.gov.af/ases',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['import/export']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'work_permit',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Work Permit',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for work permit for foreigners',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoLSA',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'business',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">👷</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://molsa.gov.af/work-permits',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['employment']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Education Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'kankor',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Kankor Exam Results',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Check university entrance exam results',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'NTEA / MoHE',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🎓</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://nexa.gov.af/results',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['students']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'diploma_attest',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Diploma Attestation',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Attest university diplomas and certificates',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoHE',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📜</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://mohe.gov.af/attestation',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['verification']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'school_cert',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'School Certificate Verification',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Verify school certificates online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Education',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'education',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📚</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://moe.gov.af/verification',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['verification']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Payment Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'electricity',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Electricity Bill Payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Pay electricity bills online (DABS)',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'DABS',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">⚡</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://brs.dabs.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['utility', 'monthly']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'water_bill',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Water Bill Payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Pay water utility bills online',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'AUWSSC',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">💧</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://auwssc.gov.af/billing',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['utility']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'property_tax',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Property Tax Payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Pay property and municipal taxes',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Kabul Municipality',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'payment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🏠</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://km.gov.af/services/safayi',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['property']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Health Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'vaccination',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Vaccination Records',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Access vaccination records and certificates',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoPH',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">💉</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://moph.gov.af/vaccine',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['health']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'health_card',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Health Services Card',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for government health services card',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoPH',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🏥</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://moph.gov.af/services',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['health']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'martyrs_card',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: "Martyrs' &amp; Disabled Card",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for special assistance cards',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MMD',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'health',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🕊️</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://mmd.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['social']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Legal &amp; Security</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'police_clearance',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Police Clearance Certificate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for criminal record clearance',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Interior',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">👮</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://moi.gov.af/clearance',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['security']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'document_attest',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Document Attestation',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Attest documents for international use',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Ministry of Foreign Affairs',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📋</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://mfa.gov.af/consular',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['legal']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'land_title',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Land Title Verification',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Verify land ownership documents',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MUDL (Arazi)',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'legal',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📍</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://mudl.gov.af/arazi',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['property']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Postal &amp; Telecom</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'postal_tracking',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Postal Service Tracking',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Track postal packages and mail',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Afghan Post',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📮</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://afghanpost.gov.af/tracking',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['tracking']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'telecom_complaint',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Telecom Complaints',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register telecom service complaints',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'ATRA',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">📱</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://atra.gov.af/complaints',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['complaint']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'domain_reg',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: '.af Domain Registration',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Register .af domain names',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'MoCIT',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'other',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">🌐</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://nic.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['internet']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Employment Services</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'civil_service',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Civil Service Jobs',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Apply for government jobs',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'IARCSC',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'employment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">👔</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://iarcsc.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>popular: true,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['jobs']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>id: 'pension',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>title: 'Pension Status',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>description: 'Check retirement pension status',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>agency: 'Pension Directorate',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>category: 'employment',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>icon: '<span class="s1">👴</span>',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link: 'https://pf.gov.af',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tags: ['retirement']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Categories</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const categories = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'all', name: 'All Services', icon: '<span class="s1">⭐</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'travel', name: 'Travel &amp; Passport', icon: '<span class="s1">✈️</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'citizen', name: 'Citizen Services', icon: '<span class="s1">👤</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'legal', name: 'Legal &amp; Traffic', icon: '<span class="s1">⚖️</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'business', name: 'Business &amp; Finance', icon: '<span class="s1">💼</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'education', name: 'Education', icon: '<span class="s1">🎓</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'payment', name: 'Payments', icon: '<span class="s1">💰</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'health', name: 'Health', icon: '<span class="s1">🏥</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'employment', name: 'Employment', icon: '<span class="s1">👔</span>' },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ id: 'popular', name: 'Popular', icon: '<span class="s1">🔥</span>' }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// App State</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentCategory = 'all';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let searchQuery = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let userLoggedIn = false;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let userFavorites = JSON.parse(localStorage.getItem('gov_favorites')) || [];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Initialize Application</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function init() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderCategories();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setupEventListeners();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>loadUserPreferences();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateStats();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Show welcome message on first visit</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!localStorage.getItem('welcome_shown')) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(showWelcomeMessage, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Render Categories</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderCategories() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('categoryTabs');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!container) return;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.innerHTML = categories.map(cat =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="category-tab ${currentCategory === cat.id ? 'active' : ''}"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>onclick="filterServices('${cat.id}')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>${cat.icon} ${cat.name}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`).join('');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Render Services</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderServices() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('servicesGrid');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!container) return;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let filteredServices = getFilteredServices();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.innerHTML = filteredServices.map(service =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="service-card" onclick="openService('${service.id}')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>${service.popular ? '&lt;span class="badge"&gt;<span class="s1">🔥</span> Popular&lt;/span&gt;' : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>${userFavorites.includes(service.id) ? '&lt;span class="badge" style="background:#f59e0b;"&gt;<span class="s1">⭐</span> Favorite&lt;/span&gt;' : ''}</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="service-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-icon"&gt;${service.icon}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="service-title"&gt;${service.title}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="service-agency"&gt;${service.agency}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="service-body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="service-description"&gt;${service.description}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${service.tags.map(tag =&gt; `&lt;span class="tag"&gt;${tag}&lt;/span&gt;`).join('')}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="service-actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button class="action-btn" onclick="openService('${service.id}'); event.stopPropagation();"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>Go to Service <span class="s2">→</span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button class="favorite-btn" onclick="toggleFavorite('${service.id}'); event.stopPropagation();"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${userFavorites.includes(service.id) ? '<span class="s1">❤️</span> Remove Favorite' : '<span class="s1">🤍</span> Add Favorite'}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`).join('');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Get Filtered Services</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function getFilteredServices() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return services.filter(service =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Filter by category</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (currentCategory === 'popular') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (!service.popular) return false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (currentCategory !== 'all') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (service.category !== currentCategory) return false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Filter by search</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (searchQuery) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const query = searchQuery.toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const matches =<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>service.title.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>service.description.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>service.agency.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>service.tags.some(tag =&gt; tag.toLowerCase().includes(query));</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (!matches) return false;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>return true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Filter Services</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function filterServices(category) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentCategory = category;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderCategories();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateStats();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Open Service (with real link)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function openService(serviceId) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const service = services.find(s =&gt; s.id === serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!service) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showNotification('Service not found', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Track service usage</p>
+<p class="p1"><span class="Apple-converted-space">        </span>trackServiceUsage(serviceId);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Show confirmation for external links</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const confirmed = confirm(`You are about to visit:\n\n${service.title}\n\nOfficial website: ${service.link}\n\nClick OK to continue to the official government website.`);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (confirmed) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Open in new tab</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.open(service.link, '_blank', 'noopener,noreferrer');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Show success message</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showNotification(`Opening ${service.title}...`, 'success');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Toggle Favorite</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function toggleFavorite(serviceId) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const index = userFavorites.indexOf(serviceId);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (index === -1) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>userFavorites.push(serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showNotification('Added to favorites', 'success');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>userFavorites.splice(index, 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showNotification('Removed from favorites', 'info');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Save to localStorage</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.setItem('gov_favorites', JSON.stringify(userFavorites));</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Update display</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Search Services</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function searchServices() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const searchInput = document.querySelector('.search-input');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (searchInput) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchQuery = searchInput.value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateStats();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Update Statistics</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateStats() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const filteredCount = getFilteredServices().length;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const totalCount = services.length;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const favoriteCount = userFavorites.length;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Update UI elements if they exist</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const statsElement = document.getElementById('stats');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (statsElement) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>statsElement.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-value"&gt;${filteredCount}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Services Found&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-value"&gt;${totalCount}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Total Services&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-value"&gt;${favoriteCount}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Your Favorites&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Track Service Usage</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function trackServiceUsage(serviceId) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const service = services.find(s =&gt; s.id === serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!service) return;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Get existing usage data</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let usageData = JSON.parse(localStorage.getItem('service_usage')) || {};</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Increment count</p>
+<p class="p1"><span class="Apple-converted-space">        </span>usageData[serviceId] = (usageData[serviceId] || 0) + 1;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Save with timestamp</p>
+<p class="p1"><span class="Apple-converted-space">        </span>usageData[`${serviceId}_last_used`] = new Date().toISOString();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Save to localStorage</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.setItem('service_usage', JSON.stringify(usageData));</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>console.log(`Service used: ${service.title} (Total: ${usageData[serviceId]} times)`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// User Authentication</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function login(username, password) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Simple demo authentication</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (username &amp;&amp; password) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>userLoggedIn = true;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('gov_user_logged_in', 'true');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>localStorage.setItem('gov_username', username);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>showNotification('Login successful!', 'success');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>showNotification('Please enter username and password', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return false;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function logout() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>userLoggedIn = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.removeItem('gov_user_logged_in');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.removeItem('gov_username');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>showNotification('Logged out successfully', 'info');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Show Notification</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showNotification(message, type = 'info') {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Create notification element if it doesn't exist</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let notification = document.getElementById('notification');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!notification) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>notification = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>notification.id = 'notification';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>notification.style.cssText = `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>right: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>padding: 16px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>box-shadow: 0 4px 12px rgba(0,0,0,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>border-left: 4px solid #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>max-width: 300px;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(notification);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Set message and style based on type</p>
+<p class="p1"><span class="Apple-converted-space">        </span>notification.textContent = message;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const colors = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>success: '#10b981',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>error: '#ef4444',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>warning: '#f59e0b',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>info: '#3b82f6'</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>notification.style.borderLeftColor = colors[type] || colors.info;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Show notification</p>
+<p class="p1"><span class="Apple-converted-space">        </span>notification.style.display = 'block';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Auto-hide after 3 seconds</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>notification.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, 3000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Load User Preferences</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function loadUserPreferences() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Check login status</p>
+<p class="p1"><span class="Apple-converted-space">        </span>userLoggedIn = localStorage.getItem('gov_user_logged_in') === 'true';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Load favorites</p>
+<p class="p1"><span class="Apple-converted-space">        </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const savedFavorites = localStorage.getItem('gov_favorites');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (savedFavorites) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>userFavorites = JSON.parse(savedFavorites);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} catch (e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>console.error('Error loading favorites:', e);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>userFavorites = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Load last category</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const savedCategory = localStorage.getItem('gov_last_category');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (savedCategory &amp;&amp; categories.find(c =&gt; c.id === savedCategory)) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentCategory = savedCategory;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Save User Preferences</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function savePreferences() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.setItem('gov_last_category', currentCategory);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Show Welcome Message</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showWelcomeMessage() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const welcomeMessage = `</p>
+<p class="p1"><span class="Apple-converted-space">            </span><span class="s1">🇦🇫</span> Welcome to Afghanistan E-Government Portal!</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>This portal provides direct access to 30+ government services.</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>Quick Start:</p>
+<p class="p1"><span class="Apple-converted-space">            </span>1. Click any service card to visit official website</p>
+<p class="p1"><span class="Apple-converted-space">            </span>2. Use search to find specific services</p>
+<p class="p1"><span class="Apple-converted-space">            </span>3. Filter by category using tabs</p>
+<p class="p1"><span class="Apple-converted-space">            </span>4. Add services to favorites for quick access</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>All links go directly to official government websites.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert(welcomeMessage);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.setItem('welcome_shown', 'true');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Export Data (for admin)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function exportServiceData() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const data = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>services: services,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>categories: categories,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>userFavorites: userFavorites,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>exportDate: new Date().toISOString(),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>totalServices: services.length</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dataStr = JSON.stringify(data, null, 2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dataUri = 'data:application/json;charset=utf-8,' + encodeURIComponent(dataStr);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const exportFileName = 'afghan_gov_services_' + new Date().toISOString().split('T')[0] + '.json';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const linkElement = document.createElement('a');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linkElement.setAttribute('href', dataUri);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linkElement.setAttribute('download', exportFileName);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linkElement.click();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>showNotification('Service data exported successfully', 'success');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Setup Event Listeners</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setupEventListeners() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Search functionality</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const searchInput = document.querySelector('.search-input');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const searchBtn = document.querySelector('.search-btn');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (searchInput) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchInput.addEventListener('input', searchServices);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchInput.addEventListener('keypress', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (e.key === 'Enter') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>searchServices();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (searchBtn) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchBtn.addEventListener('click', searchServices);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Login form if exists</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const loginForm = document.getElementById('loginForm');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (loginForm) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loginForm.addEventListener('submit', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const username = document.getElementById('username')?.value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const password = document.getElementById('password')?.value;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (login(username, password)) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Close modal if exists</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const modal = document.getElementById('loginModal');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (modal) modal.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Save preferences on page unload</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('beforeunload', savePreferences);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Keyboard shortcuts</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('keydown', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Ctrl/Cmd + F to focus search</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if ((e.ctrlKey || e.metaKey) &amp;&amp; e.key === 'f') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (searchInput) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>searchInput.focus();</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>searchInput.select();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Esc to clear search</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (e.key === 'Escape' &amp;&amp; searchInput) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchInput.value = '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchQuery = '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Quick Access Functions</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function quickAccess(serviceType) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let serviceId;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>switch(serviceType) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>case 'passport':</p>
+<p class="p1"><span class="Apple-converted-space">                </span>serviceId = 'passport';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>break;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>case 'tazkira':</p>
+<p class="p1"><span class="Apple-converted-space">                </span>serviceId = 'tazkira';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>break;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>case 'driving':</p>
+<p class="p1"><span class="Apple-converted-space">                </span>serviceId = 'driving';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>break;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>case 'electricity':</p>
+<p class="p1"><span class="Apple-converted-space">                </span>serviceId = 'electricity';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>break;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>default:</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>openService(serviceId);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// View Favorites</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function viewFavorites() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentCategory = 'all';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>searchQuery = '';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Filter to show only favorites</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const originalServices = services;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const favoriteServices = originalServices.filter(service =&gt;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>userFavorites.includes(service.id)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderCategories();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Temporarily replace services with favorites</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const tempServices = services;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>services = favoriteServices;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderServices();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>services = tempServices;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>showNotification(`Showing ${favoriteServices.length} favorite services`, 'info');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Get Most Used Services</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function getMostUsedServices(limit = 5) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const usageData = JSON.parse(localStorage.getItem('service_usage')) || {};</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Filter to get only count data (not timestamp data)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const countData = {};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (const [key, value] of Object.entries(usageData)) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!key.includes('_last_used')) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>countData[key] = value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Sort by usage count</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const sorted = Object.entries(countData)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.sort((a, b) =&gt; b[1] - a[1])</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.slice(0, limit)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.map(([id, count]) =&gt; ({</p>
+<p class="p1"><span class="Apple-converted-space">                </span>service: services.find(s =&gt; s.id === id),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>count: count</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}))</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.filter(item =&gt; item.service);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>return sorted;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Initialize app</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener('DOMContentLoaded', init);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Make functions globally available</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.filterServices = filterServices;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.openService = openService;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.toggleFavorite = toggleFavorite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.searchServices = searchServices;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.viewFavorites = viewFavorites;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.quickAccess = quickAccess;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.exportServiceData = exportServiceData;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.getMostUsedServices = getMostUsedServices;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Demo: Auto-populate with sample data if empty</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!localStorage.getItem('service_usage')) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const sampleUsage = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'passport': 15,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'tazkira': 12,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'driving': 8,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'electricity': 20,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'business_license': 5</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>localStorage.setItem('service_usage', JSON.stringify(sampleUsage));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>console.log('<span class="s1">🇦🇫</span> Afghanistan E-Government Portal loaded successfully!');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>console.log(`Total services: ${services.length}`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>console.log(`Your favorites: ${userFavorites.length}`);</p>
+<p class="p1">})();</p>
+</body>
+</html>
